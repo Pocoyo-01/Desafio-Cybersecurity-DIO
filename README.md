@@ -94,7 +94,7 @@ medusa -h 192.168.56.101 -U smb_users.txt -P senhas_spray.txt -M smbnt -t 2 -T 5
 smbclient -L //192.168.56.101 -U msfadmin
 ```
 
-- ![Teste SMB](images/smbnt-T-50.png)
+- ![Teste SMB](images/smbnt -T 50.png)
 - Assim como no teste FTP, obtive o retorno e observei que havia uma linha contendo Access Allowed. Isso acontece quando a medusa faz o teste de login além de criar as possíveis combinações. Sabendo disso, eu já poderia pegar essa informação que me foi retornada e aplicar de forma manual.
 
 ---
