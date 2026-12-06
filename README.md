@@ -43,7 +43,7 @@ ftp 192.168.56.101
 ```
 
 - **O que foi observado e validado:** Após rodar o comando acima, obtive os seguintes resultados:
-- ![Teste FTP](images/comando-ftp-ip.png)
+- ![Teste FTP](imagens/comando-ftp-ip.png)
 - E observei que houve apenas uma linha escrito a palavra FOUND, que eram as credenciais válidas para acesso.
 
 ---
